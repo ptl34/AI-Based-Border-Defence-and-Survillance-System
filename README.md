@@ -19,14 +19,14 @@ An end-to-end AI-powered surveillance pipeline for border security. It detects p
 
 | Metric | Value |
 |--------|-------|
-| YOLOv8 mAP@50 | 0.290+ |
+| YOLOv8 mAP@50 | 0.735 (best run), 0.409 (last run) |
 | Suspicious Object mAP | 0.545 |
-| Person mAP | 0.254 |
-| Anomaly Detection Accuracy | 0.993 |
-| ROC-AUC | 1.00 |
+| Person mAP | 0.166 |
+| Anomaly Detection Accuracy | 0.998 |
+| ROC-AUC | 0.990 |
 | Processing Speed (CPU) | 1.5 FPS |
-| Training Images | 126 |
-| Custom Annotated Frames | 48 |
+| Training Images | 396 train / 80 val / 88 test |
+| Custom Annotated Frames | 1.7 FPS (598 ms per frame) |
 
 ---
 
